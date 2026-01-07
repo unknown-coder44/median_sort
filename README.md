@@ -15,7 +15,7 @@ You can enter numbers separated by spaces or commas, for example:
 
 If you press Enter without typing anything, the program runs a few built-in test cases.
 
-Notes
+Note:
 Sorting is done manually in code (not using Python’s built-in sort), to match the challenge requirements.
 
 
